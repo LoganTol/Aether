@@ -1,7 +1,7 @@
 # Season Creation V2
 - [x] Landing-page copy, metadata and previews reflect player-led matches, full Schedule/Bracket views and flexible box scores; wide/narrow layouts and section link verified without overflow or runtime errors.
 - [x] Flexible set scoring and player-row box-score entry; short sets and deciding tiebreak saved and read back through match/schedule, tied/decimal scores rejected, mobile overflow absent; 38 tests pass.
-- [x] Shared calendar/time controls and authenticated Google Places venue/full-address search deployed; manual address/date/time saves verified after reload with no mobile overflow; 27 tests pass. Live Google Places search remains unverified because sandbox Maps testing is unsupported; validate on deployed site.
+- [x] Shared calendar/time controls deployed; manual address/date/time saves verified after reload with no mobile overflow; 27 tests pass. Google Maps venue search removed at the owner's request (connector disconnected, search backend deleted, keys dropped from .env) so no map-API charges can accrue; players type the venue and full address instead.
 - [x] Single-action launch includes invited players without confirming membership; verified active state, retry idempotency and continued invitation inspection. Default-false setting preserves started seasons.
 - [x] Clickable schedule/bracket cards, date/time/location saves and score summaries verified after reload; 10 matches/5 bracket rounds, no mobile overflow, 24 rule tests pass. Temporary test seasons removed.
 - [x] Full planning preview opens in Schedule with brand-green round groups; button/heading capitalization verified; 10 matchups across 5 rounds, protected activation, no mobile overflow, 21 rule tests passing.
@@ -14,6 +14,7 @@
 - [x] Player-led proposals and opposing-side result confirmation implementation.
 - [x] Advanced settings and lifecycle-aware Season Home.
 - [x] Eleven rule tests; authenticated draft creation/resume/settings and invitation-permission checks; desktop/mobile inspection.
+- [x] Free OpenStreetMap venue search with full addresses and an OpenStreetMap credit line; searched only on a deliberate action, verified live (a search for Flushing Meadows Corona Park listed the real venue and picking it filled the full address), zero Google Maps requests; 46 tests pass.
 - [ ] Email invitation delivery — blocked on owned sender-domain setup.
 - [ ] Second-account post-launch invitation claim, non-organizer match editing, opposing-side score confirmation and standings end-to-end checks — blocked on a second confirmed account; only one existing authenticated user is available.
 - [ ] MCP live validation — next explicit publish deploys the updated MCP function.
