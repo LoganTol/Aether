@@ -25,6 +25,7 @@ export type Database = {
           season_id: string
           target_id: string | null
         }
+        ComputedFields: never
         Insert: {
           action_type: string
           actor_id: string
@@ -66,6 +67,7 @@ export type Database = {
           window_end: string | null
           window_start: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -112,6 +114,7 @@ export type Database = {
           player_b_id: string
           season_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -164,6 +167,7 @@ export type Database = {
           updated_at: string
           winner_side: Database["public"]["Enums"]["winner_side"]
         }
+        ComputedFields: never
         Insert: {
           confirmed_by?: string | null
           created_at?: string
@@ -218,6 +222,7 @@ export type Database = {
           side_a_games: number
           side_b_games: number
         }
+        ComputedFields: never
         Insert: {
           id?: string
           match_id: string
@@ -257,6 +262,7 @@ export type Database = {
           slot_2: string | null
           slot_3: string | null
         }
+        ComputedFields: never
         Insert: {
           accepted_slot?: string | null
           confirmed_participant_ids?: string[]
@@ -321,6 +327,7 @@ export type Database = {
           status: Database["public"]["Enums"]["match_status"]
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           completed_at?: string | null
           created_at?: string
@@ -386,6 +393,7 @@ export type Database = {
           type: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           body?: string | null
           id?: string
@@ -427,6 +435,7 @@ export type Database = {
           timezone: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           created_at?: string
@@ -457,6 +466,7 @@ export type Database = {
           status: string
           token: string
         }
+        ComputedFields: never
         Insert: {
           accepted_by?: string | null
           created_at?: string
@@ -502,6 +512,7 @@ export type Database = {
           updated_at: string
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           display_name: string
@@ -559,6 +570,7 @@ export type Database = {
           updated_at: string
           weekly_digest: boolean
         }
+        ComputedFields: never
         Insert: {
           auto_rotate_captain?: boolean
           captain_reminders?: boolean
@@ -629,6 +641,7 @@ export type Database = {
           updated_at: string
           visibility: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           creator_id: string
@@ -675,6 +688,7 @@ export type Database = {
           side_kind: Database["public"]["Enums"]["match_side_kind"] | null
           wins: number | null
         }
+        ComputedFields: never
         Relationships: []
       }
       standings: {
@@ -689,6 +703,7 @@ export type Database = {
           side_kind: Database["public"]["Enums"]["match_side_kind"] | null
           wins: number | null
         }
+        ComputedFields: never
         Relationships: []
       }
     }
